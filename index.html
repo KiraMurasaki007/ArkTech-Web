@@ -307,7 +307,7 @@
         <li><a href="#portafolio">Portafolio</a></li>
         <li><a href="#proceso">Cómo trabajo</a></li>
         <li><a href="#precios">Precios</a></li>
-        <li><a href="#contacto" class="btn btn-primary" style="padding:9px 20px">Contrátame</a></li>
+        <li><a href="#contacto" class="btn btn-primary" style="padding:9px 20px">Contáctame</a></li>
       </ul>
     </nav>
   </div>
@@ -571,6 +571,18 @@ const CONFIG = {
   // demo: true muestra la etiqueta "Proyecto de muestra" (quitala si es trabajo de un cliente real).
   // live / code: enlaces opcionales ("Ver proyecto" y "Código").
   projects: [
+    { title: "Sistema de citas · Lumina Dental", demo: true,
+      text: "Sitio para una clínica dental con agenda en línea: el paciente elige tratamiento, doctor, día y hora en cuatro pasos y recibe la confirmación por correo. Incluye panel de administración con acceso por roles, base de datos y versión en español e inglés.",
+      tags: ["Citas en línea", "Panel de administración", "Base de datos", "Bilingüe ES/EN", "JavaScript", "Python"],
+      images: [
+        { src: "img/lumina-1.jpg", cap: "Portada" },
+        { src: "img/lumina-2.jpg", cap: "Tratamientos explicados con claridad" },
+        { src: "img/lumina-3.jpg", cap: "Elección de doctor (versión en inglés)" },
+        { src: "img/lumina-4.jpg", cap: "Calendario con horarios realmente libres (versión en inglés)" },
+        { src: "img/lumina-5.jpg", cap: "Datos del paciente" },
+        { src: "img/lumina-6.jpg", cap: "Cita confirmada: ver, cambiar o cancelar" },
+        { src: "img/lumina-7.jpg", cap: "Panel de la clínica con inicio de sesión" }
+      ], live: "https://clinica-dental-if5c.onrender.com", code: "" },
     { title: "Tienda en línea · Fernweh Supply Co.", demo: true,
       text: "Tienda de mochilas y accesorios de viaje: catálogo con filtros por categoría, carrito lateral con checkout, sección de materiales y reseñas de clientes.",
       tags: ["Tienda en línea", "Carrito", "Catálogo"],
